@@ -1,0 +1,16 @@
+.logo {
+    display: flex; 
+    justify-content: center;
+    padding-top: 25px;
+}
+
+.logo-content {
+    display: flex;
+    align-items: center;
+    gap: 8px; 
+}
+
+.logo-content img{
+    width: 45px;
+    height: auto;
+}

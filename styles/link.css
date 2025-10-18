@@ -1,0 +1,18 @@
+
+.back-link{
+    padding: 127px 940px 625px 364px;
+    text-align: center;
+    height: 700px;
+    font: var(--text);
+    color: var(--color-brand);
+    display: flex;
+    align-items: center; 
+    gap: 4px;
+    margin-top: 32px;
+    margin-left: 20px;
+}
+
+.back-link span:hover{
+    cursor: pointer;
+    font-weight: bold;
+}
