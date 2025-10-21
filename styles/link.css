@@ -1,18 +1,26 @@
-
-.back-link{
-    padding: 127px 940px 625px 364px;
-    text-align: center;
-    height: 700px;
-    font: var(--text);
+.link-button{
     color: var(--color-brand);
-    display: flex;
-    align-items: center; 
-    gap: 4px;
-    margin-top: 32px;
-    margin-left: 20px;
+    background-color: transparent;
+    border: none;
+    font-size: 16px;
 }
 
-.back-link span:hover{
+.link-button:hover{
     cursor: pointer;
     font-weight: bold;
+}
+
+.back-link-group {
+    display: flex;
+    align-items: center; 
+    gap: 8px; 
+}
+
+.title-page {
+    color: var(--content-primary);
+    margin-top: 16px; 
+}
+
+.content {
+    padding: 127px 370px 137px 365px;
 }
