@@ -1,0 +1,36 @@
+.add-item{
+    margin-top: 44px;
+    margin-left: 4px;
+    display: flex;
+}
+
+.input-item{
+    font: var(--font-family);
+    border: 1px solid var(--border-primary);
+    border-radius: 8px;
+    width: 400px;
+    height: 44px;
+    padding-left: 18px;
+}
+
+.input-item:focus{
+    border-color: var(--border-hover);
+    outline: none;
+}
+
+.button-item{
+    font: var(--font-family);
+    margin-left: 16px;
+    border-radius: 8px;
+    height: 44px;
+    width: 160px;
+    border: none;
+    color: var(--background-primary);
+    background-color: var(--color-brand);
+    cursor: pointer;
+}
+
+.button-item:hover{
+    background-color: var(--color-brand-hover);
+    color: var(--background-primary);
+}
