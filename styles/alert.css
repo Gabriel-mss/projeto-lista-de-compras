@@ -1,0 +1,14 @@
+.alert{
+    background-color: var(--color-danger);
+    color: var(--background-secondary);
+    border-radius: 8px;
+    max-width: 587px;
+    height: 41px;
+    display: flex;
+    align-items: center; 
+    justify-content: space-between; 
+    padding: 0 16px; 
+    margin: 10px auto; 
+    margin-top: 37px;
+}
+
